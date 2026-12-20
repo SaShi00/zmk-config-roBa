@@ -227,10 +227,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R      &kp T                            &kp Y      &kp U     &kp I      &kp O       &mt LEFT_BRACKET P
-&kp A             &kp S         &kp D         &lt 1 F    &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
-&mt LEFT_SHIFT Z  &kp X         &kp C         &lt 2 V    &kp B  &none      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &mt SQT SLASH
-&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE  &to 1  &to 2      &kp BACKSPACE  &kp ENTER                                   &kp RIGHT_SHIFT
+&kp Q             &kp W         &kp E         &kp R      &kp T                              &kp Y      &kp U     &kp I      &kp O       &mt LEFT_BRACKET P
+&kp A             &kp S         &kp D         &lt 1 F    &kp G  &none      &kp SQT          &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
+&mt LEFT_SHIFT Z  &kp X         &kp C         &lt 2 V    &kp B  &none      &kp GRAVE        &kp N      &kp M     &kp COMMA  &kp PERIOD  &mt SQT SLASH
+&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE  &to 1  &to 2      &lt 1 BACKSPACE  &kp ENTER                                   &kp RIGHT_SHIFT
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -238,10 +238,10 @@
 
         NUM_FUNC {
             bindings = <
-&none           &none   &none   &none   &none                      &none            &n7_f7  &n8_f8  &n9_f9  &none_f10
-&none           &none   &none   &none   &none   &none       &none  &none            &n4_f4  &n5_f5  &n6_f6  &none_f11
-&kp LEFT_SHIFT  &none   &none   &none   &none   &none       &none  &kp KP_NUMBER_0  &n1_f1  &n2_f2  &n3_f3  &none_f12
-&trans          &trans  &trans  &trans  &trans  &trans      &to 0  &trans                                   &kp RIGHT_SHIFT
+&none           &none   &none   &none   &none                                 &none            &n7_f7  &n8_f8  &n9_f9  &none_f10
+&none           &none   &none   &none   &none   &bootloader      &bootloader  &none            &n4_f4  &n5_f5  &n6_f6  &none_f11
+&kp LEFT_SHIFT  &none   &none   &none   &none   &none            &none        &kp KP_NUMBER_0  &n1_f1  &n2_f2  &n3_f3  &none_f12
+&trans          &trans  &trans  &trans  &trans  &trans           &to 0        &trans                                   &kp RIGHT_SHIFT
             >;
 
             sensor-bindings = <&scroll_up_down>;
