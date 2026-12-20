@@ -244,7 +244,7 @@
 &trans          &trans  &trans  &trans  &trans  &trans           &to 0        &trans                                   &kp RIGHT_SHIFT
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
         };
 
         SYMBOL {
