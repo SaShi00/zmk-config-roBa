@@ -9,8 +9,7 @@
 };
 
 &trackball {
-    automouse-layer = <1>;
-
+    //automouse-layer = <1>;
     //scroll-layers = <5>;
     // arrows {
     //     layers = <3>;
