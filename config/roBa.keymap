@@ -129,69 +129,79 @@
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N1>, <&kp F1>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n2_f2: n2_f2 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N2>, <&kp F2>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n3_f3: n3_f3 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N3>, <&kp F3>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n4_f4: n4_f4 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N4>, <&kp F4>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n5_f5: n5_f5 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N5>, <&kp F5>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n6_f6: n6_f6 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N6>, <&kp F6>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n7_f7: n7_f7 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N7>, <&kp F7>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n8_f8: n8_f8 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N8>, <&kp F8>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         n9_f9: n9_f9 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp N9>, <&kp F9>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         none_f10: none_f10 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&none>, <&kp F10>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
@@ -199,16 +209,17 @@
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&none>, <&kp F11>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        
+
         none_f12: none_f12 {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&none>, <&kp F12>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-
     };
 
     keymap {
@@ -216,21 +227,21 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R        &kp T                                 &kp Y      &kp U     &kp I      &kp O       &kp P
-&kp A             &kp S         &kp D         &kp F        &kp G  &none           &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V        &kp B  &kp ESCAPE      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &kp SLASH
-&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &lt 0 SPACE  &to 1  &to 2           &kp BACKSPACE  &kp ENTER                                   &kp RIGHT_SHIFT
+&kp Q             &kp W         &kp E         &kp R      &kp T                                 &kp Y      &kp U     &kp I      &kp O       &kp P
+&kp A             &kp S         &kp D         &kp F      &kp G  &none           &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V      &kp B  &kp ESCAPE      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &kp SLASH
+&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE  &to 1  &to 2           &kp BACKSPACE  &kp ENTER                                   &kp RIGHT_SHIFT
             >;
 
             sensor-bindings = <&scroll_up_down>;
         };
 
-        NUM {
+        NUM_FUNC {
             bindings = <
-&none   &none   &none   &none   &none                       &none            &mt F7 KP_NUMBER_7  &mt F8 KP_NUMBER_8  &mt F9 KP_NUMBER_9  &kp F10
-&none   &none   &none   &none   &none   &none       &none   &none            &mt F4 KP_NUMBER_4  &mt F5 KP_NUMBER_5  &mt F6 KP_NUMBER_6  &kp F11
-&none   &none   &none   &none   &none   &none       &none   &kp KP_NUMBER_0  &mt F1 KP_NUMBER_1  &mt F2 KP_NUMBER_2  &mt F3 KP_NUMBER_3  &kp F12
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                                                                       &none
+&none           &none   &none   &none   &none                       &none            &n7_f7  &n8_f8  &n9_f9  &none_f10
+&none           &none   &none   &none   &none   &none       &none   &none            &n4_f4  &n5_f5  &n6_f6  &none_f11
+&kp LEFT_SHIFT  &none   &none   &none   &none   &none       &none   &kp KP_NUMBER_0  &n1_f1  &n2_f2  &n3_f3  &none_f12
+&trans          &trans  &trans  &trans  &trans  &trans      &trans  &trans                                   &kp RIGHT_SHIFT
             >;
 
             sensor-bindings = <&scroll_up_down>;
