@@ -41,7 +41,7 @@ layers:
   - SPACE
   - {t: NUM_FUNC, h: toggle}
   - {t: SYMBOL, h: toggle}
-  - BACKSPACE
+  - {t: BACKSPACE, h: NUM_FUNC}
   - ENTER
   - RIGHT SHIFT
   NUM_FUNC:
@@ -60,8 +60,8 @@ layers:
   - ''
   - {type: held}
   - ''
-  - ''
-  - ''
+  - '&bootloader'
+  - '&bootloader'
   - ''
   - {t: '4', s: F4}
   - {t: '5', s: F5}
