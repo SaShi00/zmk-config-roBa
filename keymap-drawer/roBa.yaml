@@ -10,11 +10,11 @@ layers:
   - U
   - I
   - O
-  - {t: P, h: '['}
+  - P
   - A
   - S
   - D
-  - {t: F, h: NUM_FUNC}
+  - {t: F, h: SYMBOL}
   - G
   - ''
   - ''''
@@ -23,27 +23,27 @@ layers:
   - {t: K, s: UP ARROW}
   - {t: L, s: RIGHT ARROW}
   - ;
-  - {t: Z, h: LEFT SHIFT}
+  - {t: Z, h: LSHFT}
   - X
   - C
-  - {t: V, h: SYMBOL}
+  - {t: V, h: NUM_FUNC}
   - B
-  - ''
-  - '`'
+  - {t: default, h: toggle}
+  - \
   - N
-  - M
-  - ','
+  - {t: M, s: PAGE DOWN}
+  - {t: ',', s: PAGE UP}
   - .
-  - {t: /, h: ''''}
+  - {t: /, h: RIGHT SHIFT}
   - LEFT CONTROL
   - LEFT GUI
   - LEFT ALT
   - SPACE
-  - {t: NUM_FUNC, h: toggle}
   - {t: SYMBOL, h: toggle}
-  - {t: BACKSPACE, h: NUM_FUNC}
+  - {t: NUM_FUNC, h: toggle}
+  - BACKSPACE
   - ENTER
-  - RIGHT SHIFT
+  - DELETE
   NUM_FUNC:
   - ''
   - ''
@@ -58,10 +58,10 @@ layers:
   - ''
   - ''
   - ''
-  - {type: held}
   - ''
-  - '&bootloader'
-  - '&bootloader'
+  - ''
+  - ''
+  - ''
   - ''
   - {t: '4', s: F4}
   - {t: '5', s: F5}
@@ -70,11 +70,11 @@ layers:
   - LEFT SHIFT
   - ''
   - ''
+  - {type: held}
   - ''
+  - {t: ▽, type: trans}
   - ''
-  - ''
-  - ''
-  - KP 0
+  - '0'
   - {t: '1', s: F1}
   - {t: '2', s: F2}
   - {t: '3', s: F3}
@@ -85,9 +85,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: default, h: toggle}
   - {t: ▽, type: trans}
-  - RIGHT SHIFT
+  - {t: ▽, type: trans}
+  - ''
   SYMBOL:
   - ''
   - ''
@@ -102,34 +102,34 @@ layers:
   - ''
   - ''
   - PRINTSCREEN
-  - BRIGHTNESS DEC
+  - {t: BRIGHTNESS DEC, type: held}
   - BRI UP
   - ''
+  - '`'
   - $
   - '%'
   - ^
-  - '&'
   - (
   - )
   - LEFT SHIFT
   - ''
   - ''
-  - {type: held}
   - ''
   - ''
+  - {t: ▽, type: trans}
   - ''
-  - ''
+  - '&'
   - '*'
   - /
   - '['
   - ']'
-  - ''
-  - ''
-  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: default, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - \
   BLUETOOTH:
@@ -173,28 +173,72 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: default, h: toggle}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
+  snipe:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: default, h: toggle}
+  - {t: ▽, type: trans}
 combos:
 - p: [10, 11]
   k: TAB
   l: [default]
 - p: [0, 1]
   k: ESCAPE
-  l: [default]
+  l: [default, NUM_FUNC, SYMBOL]
 - p: [22, 23]
-  k: CAPSLOCK
+  k: '&caps_word'
   l: [default]
 - p: [38, 39]
   k: {t: BLUETOOTH, h: toggle}
   l: [default]
 - p: [18, 19]
   k: '&mkp MB1'
-  l: [default]
+  l: [default, SYMBOL, NUM_FUNC]
 - p: [19, 20]
   k: '&mkp RCLK'
-  l: [default]
+  l: [default, SYMBOL, NUM_FUNC]
 - p: [18, 20]
   k: '&mkp MB3'
-  l: [default]
+  l: [default, NUM_FUNC, SYMBOL]
