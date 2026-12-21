@@ -290,6 +290,24 @@
 
             tap-ms = <100>;
         };
+
+        m_down: m_down {
+            compatible = "zmk,behavior-mod-morph";
+            label = "M_DOWN";
+            bindings = <&kp M>, <&kp PAGE_DOWN>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LGUI)>;
+        };
+
+        cam_up: cam_up {
+            compatible = "zmk,behavior-mod-morph";
+            label = "CAM_UP";
+            bindings = <&kp COMMA>, <&kp PAGE_UP>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LGUI)>;
+        };
     };
 
     keymap {
@@ -297,10 +315,10 @@
 
         default_layer {
             bindings = <
-&kp Q               &kp W         &kp E         &kp R           &kp T                            &kp Y      &kp U     &kp I      &kp O       &kp P
-&kp A               &kp S         &kp D         &moHold_kp 2 F  &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
-&kpHold_kp LSHFT Z  &kp X         &kp C         &moHold_kp 1 V  &kp B  &to 0      &kp BACKSLASH  &kp N      &kp M     &kp COMMA  &kp PERIOD  &kpHold_kp RIGHT_SHIFT SLASH
-&kp LEFT_CONTROL    &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE       &to 2  &to 1      &kp BACKSPACE  &kp ENTER                                   &kp DELETE
+&kp Q               &kp W         &kp E         &kp R           &kp T                            &kp Y      &kp U     &kp I     &kp O       &kp P
+&kp A               &kp S         &kp D         &moHold_kp 2 F  &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow  &l_arrow    &kp SEMICOLON
+&kpHold_kp LSHFT Z  &kp X         &kp C         &moHold_kp 1 V  &kp B  &to 0      &kp BACKSLASH  &kp N      &m_down   &cam_up   &kp PERIOD  &kpHold_kp RIGHT_SHIFT SLASH
+&kp LEFT_CONTROL    &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE       &to 2  &to 1      &kp BACKSPACE  &kp ENTER                                  &kp DELETE
             >;
 
             sensor-bindings = <&scroll_up_down>;
