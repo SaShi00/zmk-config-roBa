@@ -246,7 +246,7 @@
                 <&macro_release>,
                 <&kp LCTRL &mo 4>;
         };
-        
+
         kpHold_kp: kpHold_kp {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -270,28 +270,32 @@
         };
 
         // Clockwise: normal action -> Volume Up when Shift is held
+
         enc_cw: encoder_cw {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp PG_DN>, <&kp C_VOL_UP>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
         // Counter-clockwise: normal action -> Volume Down when Shift is held
+
         enc_ccw: encoder_ccw {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp PG_UP>, <&kp C_VOL_DN>;
+
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
         // Combine both into a single sensor-rotate behavior
+
         enc_shift_vol: encoder_shift_volume {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&enc_cw>, <&enc_ccw>;
         };
-
     };
 
     keymap {
@@ -299,10 +303,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R      &kp T                            &kp Y      &kp U     &kp I      &kp O       &mt LEFT_BRACKET P
-&kp A             &kp S         &kp D         &moHold_kp 2 F    &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
-&kpHold_kp LSHFT Z  &kp X         &kp C         &moHold_kp 1 V    &kp B  &none      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &mt SQT SLASH
-&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE  &to 2  &to 1      &kp BACKSPACE  &kp ENTER                                   &kp RIGHT_SHIFT
+&kp Q               &kp W         &kp E         &kp R           &kp T                            &kp Y      &kp U     &kp I      &kp O       &kp P
+&kp A               &kp S         &kp D         &moHold_kp 2 F  &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
+&kpHold_kp LSHFT Z  &kp X         &kp C         &moHold_kp 1 V  &kp B  &none      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &kpHold_kp RIGHT_SHIFT SLASH
+&kp LEFT_CONTROL    &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE       &to 2  &to 1      &kp BACKSPACE  &kp ENTER                                   &to 0
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -313,7 +317,7 @@
 &none           &none   &none   &none   &none                                 &none   &n7_f7  &n8_f8  &n9_f9  &none_f10
 &none           &none   &none   &none   &none   &bootloader      &bootloader  &none   &n4_f4  &n5_f5  &n6_f6  &none_f11
 &kp LEFT_SHIFT  &none   &none   &none   &none   &none            &none        &kp N0  &n1_f1  &n2_f2  &n3_f3  &none_f12
-&trans          &trans  &trans  &trans  &trans  &trans           &to 0        &to 0                           &kp RIGHT_SHIFT
+&trans          &trans  &trans  &trans  &trans  &trans           &to 0        &to 0                           &trans
             >;
 
             sensor-bindings = <&scroll_up_down>;
