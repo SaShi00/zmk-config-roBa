@@ -92,14 +92,7 @@
     };
 
     behaviors {
-        scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
-            compatible = "zmk,behavior-sensor-rotate";
-            #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
-
-            tap-ms = <100>;
-        };
-
+    
         h_arrow: h_arrow {
             compatible = "zmk,behavior-mod-morph";
             label = "H_ARROW";
@@ -269,33 +262,30 @@
             bindings = <&mo>, <&kp>;
         };
 
-        // Clockwise: normal action -> Volume Up when Shift is held
-
+        // First direction (CW): Scroll Up normally -> Volume Up when Shift is held
         enc_cw: encoder_cw {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp PG_DN>, <&kp C_VOL_UP>;
-
+            bindings = <&msc SCRL_UP>, <&kp C_VOL_UP>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
-        // Counter-clockwise: normal action -> Volume Down when Shift is held
-
+        // Second direction (CCW): Scroll Down normally -> Volume Down when Shift is held
         enc_ccw: encoder_ccw {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp PG_UP>, <&kp C_VOL_DN>;
-
+            bindings = <&msc SCRL_DOWN>, <&kp C_VOL_DN>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
-        // Combine both into a single sensor-rotate behavior
-
-        enc_shift_vol: encoder_shift_volume {
+        // Combines both into your existing scroll_up_down sensor behavior
+        scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             bindings = <&enc_cw>, <&enc_ccw>;
+            tap-ms = <100>;
         };
+
     };
 
     keymap {
