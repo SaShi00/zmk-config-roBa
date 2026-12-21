@@ -297,7 +297,7 @@
             bindings = <&kp M>, <&kp PAGE_DOWN>;
 
             #binding-cells = <0>;
-            mods = <(MOD_LGUI)>;
+            mods = <(MOD_LGUI|MOD_LCTL)>;
         };
 
         cam_up: cam_up {
@@ -306,7 +306,7 @@
             bindings = <&kp COMMA>, <&kp PAGE_UP>;
 
             #binding-cells = <0>;
-            mods = <(MOD_LGUI)>;
+            mods = <(MOD_LGUI|MOD_LCTL)>;
         };
     };
 
