@@ -247,7 +247,7 @@
                 <&kp LCTRL &mo 4>;
         };
         
-        mt_shft: mt_shft {
+        kpHold_kp: kpHold_kp {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
@@ -256,6 +256,17 @@
             require-prior-idle-ms = <150>;
             retro-tap;
             bindings = <&kp>, <&kp>;
+        };
+
+        moHold_kp: moHold_kp {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <250>;
+            quick-tap-ms = <175>;
+            require-prior-idle-ms = <150>;
+            retro-tap;
+            bindings = <&mo>, <&kp>;
         };
 
         // Clockwise: normal action -> Volume Up when Shift is held
@@ -289,8 +300,8 @@
         default_layer {
             bindings = <
 &kp Q             &kp W         &kp E         &kp R      &kp T                            &kp Y      &kp U     &kp I      &kp O       &mt LEFT_BRACKET P
-&kp A             &kp S         &kp D         &lt 2 F    &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
-&mt_shft LSHFT Z  &kp X         &kp C         &lt 1 V    &kp B  &none      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &mt SQT SLASH
+&kp A             &kp S         &kp D         &moHold_kp 2 F    &kp G  &none      &kp SQT        &h_arrow   &j_arrow  &k_arrow   &l_arrow    &kp SEMICOLON
+&kpHold_kp LSHFT Z  &kp X         &kp C         &moHold_kp 1 V    &kp B  &none      &kp GRAVE      &kp N      &kp M     &kp COMMA  &kp PERIOD  &mt SQT SLASH
 &kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp SPACE  &to 2  &to 1      &kp BACKSPACE  &kp ENTER                                   &kp RIGHT_SHIFT
             >;
 
