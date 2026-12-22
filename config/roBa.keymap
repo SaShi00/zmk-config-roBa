@@ -33,6 +33,7 @@
         layers = <4>;
         input-processors = <&zip_xy_scaler 1 1>; // 1 / 2 = 1x
     };
+
     scroller {
         layers = <4>;
         input-processors = <&zip_xy_to_scroll_mapper>;
@@ -80,9 +81,9 @@
         };
 
         midClick {
-            bindings = <&mkp MB3>;
+            bindings = <&mclk_scrl 4 MB3>;
             key-positions = <18 20>;
-            layers = <0 1 2>;
+            layers = <0 2 1>;
         };
     };
 
@@ -351,7 +352,6 @@
             tapping-term-ms = <200>;
             bindings = <&mo>, <&mkp>;
         };
-
     };
 
     keymap {
