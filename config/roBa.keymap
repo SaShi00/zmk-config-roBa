@@ -23,7 +23,7 @@
         layers = <4>;
         input-processors =
             <&zip_xy_to_scroll_mapper>,
-            <&zip_xy_scaler 1 8>; // Scroll speed (1/2x — change to <1 4> if too fast)
+            <&zip_xy_scaler 1 32>; // Scroll speed (1/2x — change to <1 4> if too fast)
     };
 };
 
