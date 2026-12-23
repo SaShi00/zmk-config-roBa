@@ -339,6 +339,13 @@
             tapping-term-ms = <200>;
             bindings = <&mo>, <&mkp>;
         };
+        
+        zoom_enc: zoom_enc {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&kp LC(EQUAL)>, <&kp LC(MINUS)>; // Zoom in / out
+            tap-ms = <20>;
+        };
     };
 
     keymap {
@@ -363,7 +370,7 @@
 &trans          &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &none
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&zoom_enc>;
         };
 
         SYMBOL {
@@ -374,7 +381,7 @@
 &trans          &trans  &trans           &trans                &trans        &trans      &trans     &trans                                                          &kp BACKSLASH
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&zoom_enc>;
         };
 
         BLUETOOTH {
