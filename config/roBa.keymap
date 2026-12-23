@@ -18,15 +18,12 @@
 
 &trackball_listener {
     input-processors = <&zip_xy_scaler 2 1>; // Normal cursor speed (2x)
-
     scroller {
         layers = <4>;
-        input-processors =
-            <&zip_xy_to_scroll_mapper>,
-            <&zip_xy_scaler 1 32>; // Scroll speed (1/2x — change to <1 4> if too fast)
+        input-processors = <&zip_xy_to_scroll_mapper>, <&zip_xy_scaler 1 32>;
+ // Scroll speed (1/2x — change to <1 4> if too fast)
     };
 };
-
 
 / {
     combos {
@@ -35,7 +32,7 @@
         tab {
             bindings = <&kp TAB>;
             key-positions = <10 11>;
-            layers = <0>;
+            layers = <0 1 2>;
         };
 
         esc {
@@ -47,13 +44,13 @@
         caps {
             bindings = <&caps_word>;
             key-positions = <22 23>;
-            layers = <0>;
+            layers = <0 1 2>;
         };
 
         layer3 {
             bindings = <&to 3>;
             key-positions = <38 39>;
-            layers = <0>;
+            layers = <0 1 2>;
         };
 
         leftClick {
