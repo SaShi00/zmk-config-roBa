@@ -20,7 +20,7 @@
     input-processors = <&zip_xy_scaler 2 1>; // Normal cursor speed (2x)
     scroller {
         layers = <4>;
-        input-processors = <&zip_xy_to_scroll_mapper>, <&zip_xy_scaler 1 32>;
+        input-processors = <&zip_xy_to_scroll_mapper>, <&zip_xy_scaler 1 100>;
  // Scroll speed (1/2x — change to <1 4> if too fast)
     };
 };
