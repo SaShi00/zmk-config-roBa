@@ -2,9 +2,9 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/pointing.h>
 
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 40
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 20
+#include <dt-bindings/zmk/pointing.h>
 
 &mt {
     flavor = "balanced";
@@ -18,10 +18,12 @@
 
 &trackball_listener {
     input-processors = <&zip_xy_scaler 2 1>; // Normal cursor speed (2x)
+
     scroller {
         layers = <4>;
-        input-processors = <&zip_xy_to_scroll_mapper>, <&zip_xy_scaler 1 100>;
- // Scroll speed (1/2x — change to <1 4> if too fast)
+        input-processors =
+            <&zip_xy_scaler 1 32>,        // MUST come first (try 1 8 for faster, 1 24 for slower)
+            <&zip_xy_to_scroll_mapper>;
     };
 };
 
