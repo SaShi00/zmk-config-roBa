@@ -125,7 +125,7 @@
             #binding-cells = <0>;
             bindings = <&kp N1>, <&kp F1>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n2_f2: n2_f2 {
@@ -133,7 +133,7 @@
             #binding-cells = <0>;
             bindings = <&kp N2>, <&kp F2>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n3_f3: n3_f3 {
@@ -141,7 +141,7 @@
             #binding-cells = <0>;
             bindings = <&kp N3>, <&kp F3>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n4_f4: n4_f4 {
@@ -149,7 +149,7 @@
             #binding-cells = <0>;
             bindings = <&kp N4>, <&kp F4>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n5_f5: n5_f5 {
@@ -157,7 +157,7 @@
             #binding-cells = <0>;
             bindings = <&kp N5>, <&kp F5>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n6_f6: n6_f6 {
@@ -165,7 +165,7 @@
             #binding-cells = <0>;
             bindings = <&kp N6>, <&kp F6>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n7_f7: n7_f7 {
@@ -173,7 +173,7 @@
             #binding-cells = <0>;
             bindings = <&kp N7>, <&kp F7>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n8_f8: n8_f8 {
@@ -181,7 +181,7 @@
             #binding-cells = <0>;
             bindings = <&kp N8>, <&kp F8>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         n9_f9: n9_f9 {
@@ -189,7 +189,7 @@
             #binding-cells = <0>;
             bindings = <&kp N9>, <&kp F9>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         none_f10: none_f10 {
@@ -197,7 +197,7 @@
             #binding-cells = <0>;
             bindings = <&none>, <&kp F10>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         none_f11: none_f11 {
@@ -205,7 +205,7 @@
             #binding-cells = <0>;
             bindings = <&none>, <&kp F11>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         none_f12: none_f12 {
@@ -213,7 +213,7 @@
             #binding-cells = <0>;
             bindings = <&none>, <&kp F12>;
 
-            mods = <(MOD_LSFT|MOD_RSFT)>;
+            mods = <(MOD_LCTL)>;
         };
 
         // Holds LCTRL and activates Layer 4 while held
