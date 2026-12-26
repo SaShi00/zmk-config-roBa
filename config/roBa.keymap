@@ -1,9 +1,10 @@
 #include <input/processors.dtsi>
+
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 20
+
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
-
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 20
 #include <dt-bindings/zmk/pointing.h>
 
 &mt {
@@ -13,16 +14,17 @@
 
 &trackball {
     automouse-layer = <5>;
+
     // scroll-layers = <4>; // Leave commented out when using zip_xy_to_scroll_mapper
 };
 
 &trackball_listener {
     input-processors = <&zip_xy_scaler 2 1>; // Normal cursor speed (2x)
-
     scroller {
         layers = <4>;
         input-processors =
-            <&zip_xy_scaler 1 32>,        // MUST come first (try 1 8 for faster, 1 24 for slower)
+            <&zip_xy_scaler 1 32>,
+            // MUST come first (try 1 8 for faster, 1 24 for slower),
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -53,24 +55,6 @@
             bindings = <&to 3>;
             key-positions = <38 39>;
             layers = <0 1 2>;
-        };
-
-        leftClick {
-            bindings = <&mkp MB1>;
-            key-positions = <18 19>;
-            layers = <0 2 1>;
-        };
-
-        rightClick {
-            bindings = <&mkp RCLK>;
-            key-positions = <19 20>;
-            layers = <0 2 1>;
-        };
-
-        midClick {
-            bindings = <&mclk_scrl 4 MB3>;
-            key-positions = <18 20>;
-            layers = <0 2 1>;
         };
     };
 
@@ -401,12 +385,11 @@
 
         MOUSE {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                  &trans     &trans     &trans     &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp RCLK  &mkp MCLK  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &to 0  &trans  &mo 5      &trans     &trans     &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &to 0                                   &trans
+&trans  &trans  &trans  &trans  &trans                      &trans  &trans     &trans            &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp LCLK  &mclk_scrl 4 MB3  &mkp RCLK  &trans
+&trans  &trans  &trans  &trans  &trans  &to 0       &trans  &trans  &trans     &trans            &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &to 0                                           &trans
             >;
         };
-
     };
 };
