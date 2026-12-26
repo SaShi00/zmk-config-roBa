@@ -12,7 +12,7 @@
 };
 
 &trackball {
-    // automouse-layer = <1>;
+    automouse-layer = <5>;
     // scroll-layers = <4>; // Leave commented out when using zip_xy_to_scroll_mapper
 };
 
@@ -398,5 +398,15 @@
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &to 0                           &trans
             >;
         };
+
+        MOUSE {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                  &trans     &trans     &trans     &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp RCLK  &mkp MCLK  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &to 0  &trans  &mo 5      &trans     &trans     &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &to 0                                   &trans
+            >;
+        };
+
     };
 };
