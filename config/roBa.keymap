@@ -24,7 +24,7 @@
         layers = <4>;
         input-processors =
             <&zip_xy_scaler 1 32>,
-            // MUST come first (try 1 8 for faster, 1 24 for slower),
+            // MUST come first (try 1 8 for faster, 1 24 for slower),,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -344,7 +344,7 @@
 &none           &none   &none   &none   &none                       &none   &n7_f7  &n8_f8  &n9_f9  &none_f10
 &none           &none   &none   &none   &none   &none       &none   &none   &n4_f4  &n5_f5  &n6_f6  &none_f11
 &kp LEFT_SHIFT  &none   &none   &none   &none   &trans      &none   &kp N0  &n1_f1  &n2_f2  &n3_f3  &none_f12
-&trans          &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &none
+&trans          &trans  &trans  &trans  &trans  &trans      &trans  &to 0                           &none
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -355,7 +355,7 @@
 &none           &none   &kp C_MUTE       &kp C_VOL_DN          &kp C_VOL_UP                         &kp EXCLAMATION  &kp AT_SIGN   &kp HASH   &kp MINUS             &kp EQUAL
 &none           &none   &kp PRINTSCREEN  &kp C_BRIGHTNESS_DEC  &kp C_BRI_UP  &none       &kp GRAVE  &kp DOLLAR       &kp PERCENT   &kp CARET  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
 &kp LEFT_SHIFT  &none   &none            &none                 &none         &trans      &none      &kp AMPERSAND    &kp ASTERISK  &kp SLASH  &kp LEFT_BRACKET      &kp RIGHT_BRACKET
-&trans          &trans  &trans           &trans                &trans        &trans      &trans     &trans                                                          &kp BACKSLASH
+&trans          &trans  &trans           &trans                &trans        &trans      &trans     &to 0                                                           &kp BACKSLASH
             >;
 
             sensor-bindings = <&scroll_up_down>;
@@ -366,7 +366,7 @@
 &trans  &trans  &trans  &trans  &trans                           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &trans  &trans  &trans  &trans  &trans  &trans      &bootloader  &trans        &trans        &trans        &trans        &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans       &trans        &trans        &trans        &trans        &bt BT_CLR
-&trans  &trans  &trans  &trans  &trans  &trans      &trans       &trans                                                  &bt BT_CLR_ALL
+&trans  &trans  &trans  &trans  &trans  &trans      &trans       &to 0                                                   &bt BT_CLR_ALL
             >;
 
             sensor-bindings = <&scroll_up_down>;
